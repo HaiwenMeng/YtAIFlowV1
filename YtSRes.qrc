@@ -1,0 +1,43 @@
+<RCC>
+    <qresource prefix="/">
+        <file>ResourYolo/pStart.png</file>
+        <file>ResourYolo/qt_zh_CN.qm</file>
+        <file>ResourYolo/Soft.ico</file>
+        <file>ResourYolo/Selfbutton/dataset.png</file>
+        <file>ResourYolo/Selfbutton/label.png</file>
+        <file>ResourYolo/Selfbutton/model-predict-1.png</file>
+        <file>ResourYolo/Selfbutton/system.png</file>
+        <file>ResourYolo/Selfbutton/第一张.png</file>
+        <file>ResourYolo/Selfbutton/多边形.png</file>
+        <file>ResourYolo/Selfbutton/矩形.png</file>
+        <file>ResourYolo/Selfbutton/模型训练.png</file>
+        <file>ResourYolo/Selfbutton/倾斜矩形.png</file>
+        <file>ResourYolo/Selfbutton/删除.png</file>
+        <file>ResourYolo/Selfbutton/上一张.png</file>
+        <file>ResourYolo/Selfbutton/椭圆.png</file>
+        <file>ResourYolo/Selfbutton/下一张.png</file>
+        <file>ResourYolo/Selfbutton/新建.png</file>
+        <file>ResourYolo/Selfbutton/圆形未选中.png</file>
+        <file>ResourYolo/Selfbutton/最后一张.png</file>
+        <file>ResourYolo/Selfbutton/点.png</file>
+        <file>ResourYolo/Selfbutton/手动.png</file>
+        <file>ResourYolo/Selfbutton/自动.png</file>
+        <file>ResourYolo/Selfbutton/减少.png</file>
+        <file>ResourYolo/Selfbutton/增加.png</file>
+        <file>ResourYolo/Selfbutton/清空.png</file>
+        <file>ResourYolo/Selfbutton/重载.png</file>
+        <file>ResourYolo/Selfbutton/移除.png</file>
+        <file>ResourYolo/Selfbutton/保存.png</file>
+        <file>ResourYolo/Selfbutton/返回主页.png</file>
+        <file>ResourYolo/Selfbutton/转到目录.png</file>
+        <file>ResourYolo/Selfbutton/未标注.png</file>
+        <file>ResourYolo/Selfbutton/已标注.png</file>
+        <file>ResourYolo/Selfbutton/项目管理.png</file>
+        <file>ResourYolo/Arial.ttf</file>
+        <file>ResourYolo/Arial.Unicode.ttf</file>
+        <file>ResourYolo/Selfbutton/line.png</file>
+        <file>styles/dark.qss</file>
+        <file>ResourYolo/CommercialIcons/check.svg</file>
+        <file>ResourYolo/CommercialIcons/train.svg</file>
+    </qresource>
+</RCC>

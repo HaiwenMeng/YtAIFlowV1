@@ -1,0 +1,26 @@
+# Qt/qmake generated files
+debug/
+release/
+Makefile
+Makefile.*
+.qmake.stash
+mocinclude.opt
+ui_*.h
+moc_*.cpp
+qrc_*.cpp
+
+# Build outputs
+*.obj
+*.tmp.obj
+*.o
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.exe
+*.dll
+
+# User/local IDE files
+*.pro.user
+*.user
+*.autosave
